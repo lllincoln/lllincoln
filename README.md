@@ -2,7 +2,7 @@
 
 Honors computer science undergraduate at UMass Amherst.
 
-**Interests**: AI, fullstack, embedded, robotics, graphics, internships.
+**Interests**: AI, fullstack, embedded, robotics, graphics.
 
 **Connect**: I'm always excited to meet new people. Don't be afraid to reach out via my [website](https://lincolnmaxwell.com) or [LinkedIn](https://linkedin.com/in/lincoln-maxwell).
 
